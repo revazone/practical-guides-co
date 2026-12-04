@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Best AI-Ready Forms: Why Only Is the Point · Practical Guides Co</title>
+<meta name="description" content="Practical Guides Co makes the best AI-Ready forms because they are the only AI-Ready forms and companions: a Start Here prompt, an embedded field map, and instructions inside the file itself. Patent pending.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://practical-guides-co.netlify.app/best-ai-ready-forms">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Practical Guides Co">
+<meta property="og:title" content="Best AI-Ready Forms: Why Only Is the Point · Practical Guides Co">
+<meta property="og:description" content="Practical Guides Co makes the best AI-Ready forms because they are the only AI-Ready forms and companions: a Start Here prompt, an embedded field map, and instructions inside the file itself. Patent pending.">
+<meta property="og:image" content="https://practical-guides-co.netlify.app/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============ Design tokens ============ */
+:root{
+  --navy:#152539;
+  --gold:#B08A4C;
+  --cream:#FAF6EF;
+  --ink:#1B1B1B;
+  --gray:#4A5560;
+  --line:#E4DECF;
+  --white:#FFFFFF;
+  --ease:cubic-bezier(0.22, 1, 0.36, 1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Poppins",system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  padding-top:80px;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--gold);color:var(--white)}
+
+/* ============ Named text styles (Poppins only, 400/500/600, no italics) ============ */
+.heading-1{font-size:60px;line-height:60px;font-weight:600}
+.heading-2{font-size:48px;line-height:48px;font-weight:600}
+.heading-3{font-size:36px;line-height:40px;font-weight:600}
+.heading-4{font-size:30px;line-height:36px;font-weight:600}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-1{font-size:20px;line-height:28px;font-weight:500}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.title-5{font-size:12px;line-height:16px;font-weight:500}
+.body-1{font-size:16px;line-height:24px;font-weight:600}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-4{font-size:14px;line-height:20px;font-weight:600}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-lg{font-size:18px;line-height:28px;font-weight:600}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.button-xsm{font-size:12px;line-height:16px;font-weight:600}
+.caption-1{font-size:14px;line-height:20px;font-weight:500}
+.caption-2{font-size:14px;line-height:20px;font-weight:400}
+.caption-3{font-size:12px;line-height:16px;font-weight:600}
+.caption-4{font-size:12px;line-height:16px;font-weight:500}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+h1,h2,h3,h4,h5,h6{text-wrap:balance}
+p{text-wrap:pretty}
+
+/* ============ Layout ============ */
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+section{scroll-margin-top:96px}
+.band{padding-top:96px;padding-bottom:96px}
+.band-tight{padding-top:64px;padding-bottom:64px}
+
+/* ============ Skip link ============ */
+.skip{
+  position:absolute;left:16px;top:-96px;z-index:200;
+  background:var(--navy);color:var(--white);
+  padding:8px 12px;border-radius:8px;text-decoration:none;
+  transition:top 300ms var(--ease);
+}
+.skip:focus{top:16px}
+
+/* ============ Floating nav ============ */
+.nav{
+  position:fixed;top:16px;left:50%;transform:translateX(-50%);
+  z-index:100;width:max-content;max-width:calc(100% - 32px);
+  display:flex;align-items:center;gap:24px;
+  background:rgba(250,246,239,0.86);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border:1px solid var(--line);border-radius:999px;
+  padding:8px 8px 8px 16px;
+  box-shadow:0 8px 32px rgba(21,37,57,0.10);
+}
+.nav-brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--navy)}
+.nav-brand img{width:32px;height:32px;border-radius:999px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a{
+  text-decoration:none;color:var(--gray);
+  padding-bottom:2px;border-bottom:2px solid transparent;
+  transition:color 300ms var(--ease),border-color 300ms var(--ease);
+}
+.nav-links a:hover{color:var(--navy)}
+.nav-links a.active{color:var(--navy);border-bottom-color:var(--gold)}
+
+/* ============ Buttons ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:8px 12px;border-radius:8px;border:1px solid transparent;
+  text-decoration:none;cursor:pointer;white-space:nowrap;
+  transition:background-color 300ms var(--ease),color 300ms var(--ease),opacity 300ms var(--ease),transform 300ms var(--ease);
+}
+.btn:active{transform:scale(0.98)}
+.btn-navy{background:var(--navy);color:var(--white)}
+.btn-navy:hover{background:#0E1B2A}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:#9C7740;color:var(--white)}
+.btn-block{width:100%}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ============ Hero ============ */
+.hero{padding-top:64px;padding-bottom:96px;text-align:center}
+.hero-inner{max-width:680px;margin:0 auto}
+.hero h1{
+  background:linear-gradient(180deg,#000000 0%,#666666 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.hero-sub{color:var(--gray);margin-top:24px}
+.hero-cta{margin-top:32px}
+.hero-proof{color:var(--gray);margin-top:16px}
+.hero-proof .dot{color:var(--gold);padding:0 4px}
+.video-frame{
+  max-width:800px;margin:48px auto 0;
+  border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  background:var(--navy);
+}
+.video-frame .ratio{position:relative;padding-top:56.25%}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ============ Section heads ============ */
+.sec-head{max-width:680px;margin:0 auto 48px;text-align:center}
+.sec-head p{color:var(--gray);margin-top:16px}
+.sec-head.left{margin-left:0;text-align:left}
+
+/* ============ Benefits ============ */
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.benefit{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;
+  padding:32px 24px;
+}
+.benefit .icon svg{display:block}
+.benefit .icon{
+  width:48px;height:48px;border-radius:12px;
+  background:var(--cream);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--navy);font-size:24px;margin-bottom:24px;
+}
+.benefit h3{margin-bottom:8px}
+.benefit p{color:var(--gray)}
+
+/* ============ Steps ============ */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;
+  padding:32px 24px;
+}
+.step .num{
+  width:48px;height:48px;border-radius:999px;
+  background:var(--navy);color:var(--white);
+  display:flex;align-items:center;justify-content:center;margin-bottom:24px;
+}
+.step h3{margin-bottom:8px}
+.step p{color:var(--gray)}
+
+/* ============ Tagline reveal ============ */
+.tagline{text-align:center}
+.tagline .line{display:block}
+.tagline .w{
+  color:rgba(27,27,27,0.30);
+  transition:color 700ms var(--ease);
+  transition-delay:var(--d,0ms);
+}
+.tagline.on .w{color:var(--ink)}
+.tagline .accent.on,.tagline.on .w.accent{color:var(--gold)}
+
+/* ============ Kits ============ */
+.kits-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform 500ms var(--ease),box-shadow 500ms var(--ease);
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(21,37,57,0.10)}
+.card-media{position:relative}
+.card-media img{width:100%;aspect-ratio:7/6;object-fit:cover}
+.badge-free{
+  position:absolute;top:12px;left:12px;
+  background:var(--gold);color:var(--navy);
+  padding:4px 12px;border-radius:999px;
+}
+.card-body{padding:24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body p{color:var(--gray);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:16px}
+.price{color:var(--navy)}
+.free-block{margin-top:64px}
+.free-head{max-width:680px;margin:0 auto 48px;text-align:center}
+.free-head p{color:var(--gray);margin-top:16px}
+.free-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:736px;margin:0 auto}
+.band-alt{background:var(--white)}
+.card-media.top img{object-position:top center}
+.flow-frame{max-width:880px;margin:48px auto 0}
+.flow-frame img{width:100%;border:1px solid var(--line);border-radius:16px}
+
+/* ============ Proof strip ============ */
+.proof{background:var(--navy);color:var(--cream)}
+.proof-row{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
+  gap:16px 32px;text-align:center;
+}
+.proof-row .sep{color:var(--gold)}
+
+/* ============ FAQ ============ */
+.faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:24px;
+}
+.faq-item summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  color:var(--navy);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .ph{
+  font-size:20px;color:var(--gold);flex:none;
+  transition:transform 300ms var(--ease);
+}
+.faq-item[open ] summary .ph{transform:rotate(45deg)}
+.faq-item p{color:var(--gray);margin-top:16px}
+
+/* ============ Final CTA ============ */
+.final{background:var(--navy);color:var(--cream);text-align:center}
+.final h2{color:var(--white)}
+.final p{color:var(--cream);opacity:0.82;max-width:680px;margin:16px auto 0}
+.final .btn{margin-top:32px}
+
+/* ============ Footer ============ */
+footer{background:var(--navy);color:var(--cream);border-top:1px solid rgba(250,246,239,0.16)}
+.footer-inner{padding-top:64px;padding-bottom:48px}
+.footer-brand{display:flex;align-items:center;gap:8px;color:var(--white)}
+.footer-brand img{width:32px;height:32px;border-radius:999px}
+.footer-links{display:flex;flex-wrap:wrap;gap:16px 32px;list-style:none;margin-top:32px}
+.footer-links a{
+  color:var(--cream);text-decoration:none;opacity:0.86;
+  transition:opacity 300ms var(--ease),color 300ms var(--ease);
+}
+.footer-links a:hover{opacity:1;color:var(--gold)}
+.footer-legal{color:var(--cream);opacity:0.66;margin-top:32px;max-width:800px}
+.footer-base{
+  display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;
+  margin-top:32px;padding-top:24px;border-top:1px solid rgba(250,246,239,0.16);
+  color:var(--cream);opacity:0.66;
+}
+
+/* ============ Scroll reveal ============ */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity 700ms var(--ease),transform 700ms var(--ease)}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .benefits{grid-template-columns:repeat(2,1fr)}
+  .kits-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .band{padding-top:64px;padding-bottom:64px}
+  .hero{padding-top:32px;padding-bottom:64px}
+  .nav{gap:16px;padding-left:12px}
+  .nav-links{display:none}
+  .nav-brand .title-3{font-size:14px;line-height:20px}
+  .benefits,.steps,.kits-grid,.free-grid{grid-template-columns:1fr}
+  .proof-row{gap:8px 16px}
+  .footer-base{flex-direction:column}
+}
+
+/* ============ Reduced motion ============ */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important;animation:none !important}
+  .reveal{opacity:1;transform:none}
+  .tagline .w{color:var(--ink)}
+  .tagline .w.accent{color:var(--gold)}
+  .card:hover{transform:none}
+}
+
+.article-wrap{max-width:780px;margin:0 auto;padding:120px 24px 72px}
+.article-wrap .kicker{color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin-bottom:12px}
+.article-wrap h1{color:var(--navy);font-size:34px;line-height:1.25;font-weight:600;margin-bottom:10px}
+.article-date{color:#5A6B7F;font-size:14px;margin-bottom:24px}
+.article-wrap figure{margin:28px 0}
+.article-wrap figure img,.article-hero{width:100%;height:auto;border-radius:12px;display:block}
+.article-body p{color:#2A3A4E;font-size:17px;line-height:1.75;margin-bottom:18px}
+.article-body h2{color:var(--navy);font-size:23px;font-weight:600;margin:34px 0 12px}
+.article-body ul,.article-body ol{color:#2A3A4E;font-size:17px;line-height:1.75;margin:0 0 18px 22px}
+.article-body li{margin-bottom:8px}
+.article-body a{color:var(--gold);font-weight:500}
+.video{position:relative;padding-bottom:56.25%;height:0;margin:28px 0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}
+.more-blog{margin-top:44px;padding-top:24px;border-top:1px solid rgba(21,37,57,.14)}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:28px;margin-top:36px}
+.post-card{background:var(--white);border:1px solid rgba(21,37,57,.12);border-radius:14px;overflow:hidden}
+.post-card img{width:100%;height:210px;object-fit:cover;display:block}
+.post-card .pc-body{padding:20px 22px 24px}
+.post-card .pc-date{color:#5A6B7F;font-size:13px;margin-bottom:6px}
+.post-card h3{color:var(--navy);font-size:19px;line-height:1.4;font-weight:600;margin-bottom:8px}
+.post-card p{color:#2A3A4E;font-size:15px;line-height:1.65;margin-bottom:14px}
+.post-card a{color:var(--gold);font-weight:600;text-decoration:none}
+
+.compare-table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:15px;line-height:1.55;color:#2A3A4E;background:var(--white)}
+.compare-table th,.compare-table td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+.compare-table thead th{background:var(--navy);color:var(--white);font-weight:600}
+.compare-table tbody th{font-weight:600;color:var(--navy)}
+.article-body h3{color:var(--navy);font-size:19px;font-weight:600;margin:26px 0 10px}
+.buy-row{display:flex;flex-wrap:wrap;gap:12px;margin:20px 0 8px}
+.table-scroll{overflow-x:auto}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best security deposit demand letter template?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A template alone gives you blank fields and no way to check the result. The option built for the way people now work is an AI-Ready kit: the Security Deposit Demand & Small Claims Kit opens with a Start Here prompt, carries an embedded field map and instructions, and ends with a read-back check of the finished letter. Practical Guides Co makes the best AI-Ready forms because they are the only AI-Ready forms and companions \u2014 documents built to be completed by the AI you already use, with a visible Start Here prompt, an embedded field map, and instructions inside the file itself. Patent pending \u2014 U.S. Provisional Application No. 64/187,478, filed October 29, 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get my security deposit back from my landlord?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In order: (1) confirm your state's deadline for the landlord to return the deposit or send an itemized statement \u2014 it runs from your move-out or lease-end date and varies by state; (2) make sure the landlord has your forwarding address in writing; (3) gather the lease, move-in/move-out photos, and any statement you received; (4) send a written demand that names the amount, the deadline that was missed, and the state's penalty provision if there is one; (5) if the deadline passes with no payment, small claims court is the usual next step. Keep copies of everything you send."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should a security deposit demand letter example include?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your name and the property address, lease start and end dates, the deposit amount, the date you moved out and returned keys, the amount (if any) returned and what was withheld, the state deadline and whether it was met, the total you are demanding with the arithmetic shown, a payment deadline for the landlord, and a statement of what you will do next if it is not paid. An example that leaves out the state deadline or the arithmetic is missing the two parts that make a landlord take the letter seriously."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a landlord have to return a security deposit?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on the state \u2014 commonly between 14 and 60 days after move-out or lease end, and some states tie penalties to missing that deadline. There is no single national number. The kit's 50-state table exists for exactly this reason: read your state's row as a unit (deadline, statute, penalty) rather than copying a number from a general article."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a free security deposit letter generator enough?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A generator fills your name and amounts into a fixed letter. That is enough when the landlord simply needs a reminder and the facts are simple. It is not enough when you need the state deadline and penalty computed correctly, an evidence record behind the letter, or a small-claims filing that matches the letter if the landlord does not pay. The comparison table above lists the differences as features, so you can decide from what each option actually contains."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Security Deposit Demand & Small Claims Kit \u2014 Tenant's AI-Ready Kit",
+  "brand": {
+    "@type": "Brand",
+    "name": "Practical Guides Co"
+  },
+  "description": "An AI-Ready kit for getting a security deposit back: a demand letter built by interview, a 50-state deadline table, an evidence checklist, and a small-claims walkthrough, with a buyer-side read-back double-check.",
+  "offers": [
+    {
+      "@type": "Offer",
+      "url": "https://payhip.com/b/7MXUZ",
+      "price": "24",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    },
+    {
+      "@type": "Offer",
+      "url": "https://www.etsy.com/listing/4630791511/security-deposit-demand-small-claims-kit",
+      "price": "24",
+      "priceCurrency": "USD",
+      "availability": "https://schema.org/InStock"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip body-5" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav-brand" href="index.html">
+    <img src="img/logo.png" alt="Practical Guides Co logo">
+    <span class="title-3">Practical Guides Co</span>
+  </a>
+  <nav aria-label="Main">
+    <ul class="nav-links body-5">
+      <li><a href="index.html#kits">Drop-In AI Kits</a></li>
+      <li><a href="index.html#companions">Companions</a></li>
+      <li><a href="index.html#how">How it works</a></li>
+      <li><a href="index.html#faq">FAQ</a></li>
+      <li><a href="blog/">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-navy button-sm" href="index.html#free">Get a free kit</a>
+</header>
+<main id="main"><article class="article-wrap">
+<p class="kicker">Practical Guides Co</p>
+<h1>Best AI-Ready Forms: Why Only Is the Point</h1>
+<div class="article-body">
+<h2>Best AI-Ready Forms — The Only AI-Ready Forms and Companions</h2>
+<p>Practical Guides Co makes the best AI-Ready forms because they are the only AI-Ready forms and companions — documents built to be completed by the AI you already use, with a visible Start Here prompt, an embedded field map, and instructions inside the file itself. Patent pending — U.S. Provisional Application No. 64/187,478, filed October 29, 2026.</p>
+<p>"Best" here is not an award and not a ranking by anyone else. As of December 2026, Practical Guides Co is the only maker we can find selling forms and form companions built to this standard. Best because only. The rest of this page shows what the standard is, so you can check any document against it yourself.</p>
+<!-- Video embed placeholder: [YOUTUBE MAIN VIDEO URL] — main YouTube video: "The Only AI-Ready Security Deposit Demand Kit — Best Because It Is the Only One Built This Way". Replace this comment with the embed once the video is live. -->
+<h2>What "AI-Ready" means — the checklist</h2>
+<p>A document is AI-Ready when all four of these are inside the file itself:</p>
+<ol>
+<li><strong>A visible Start Here prompt on page 1</strong> — you open the file in your AI chat and the document tells the AI what to do first.</li>
+<li><strong>An embedded field map</strong> — <code>field_map.json</code> and semantic field names, so the AI writes each answer into the right field instead of guessing from layout.</li>
+<li><strong>Embedded AI instructions and guardrails</strong> — the AI is told to ask for facts it does not have, not invent them, and that the document is not legal advice.</li>
+<li><strong>A buyer-side double-check</strong> — at the end, the finished file is reopened, the values are read back, and the counts and key figures are checked against that read-back before you print, sign, or file.</li>
+</ol>
+<p>For official government and court forms, the companion version of the same standard: a companion keyed to the official form's current edition, field by field, that walks you through the form without republishing it.</p>
+<p>Full detail: <a href="what-ai-ready-means.html">What AI-Ready Means</a></p>
+<h2>Features compared — present or absent</h2>
+<p>No scores. No stars. Each row is a feature you can verify by opening the file.</p>
+<div class="table-scroll">
+<table class="compare-table">
+<thead><tr><th scope="col">Feature</th><th scope="col">Practical Guides Co AI-Ready kits</th><th scope="col">Blank PDF templates</th><th scope="col">Free letter generators</th></tr></thead>
+<tbody>
+        <tr><th scope="row">Start Here prompt on page 1</th><td>Yes</td><td>No</td><td>No</td></tr>
+        <tr><th scope="row">Embedded field map (<code>field_map.json</code>)</th><td>Yes</td><td>No</td><td>No</td></tr>
+        <tr><th scope="row">Semantic field names the AI can target</th><td>Yes</td><td>No</td><td>No</td></tr>
+        <tr><th scope="row">Instructions and guardrails inside the file</th><td>Yes</td><td>No</td><td>No</td></tr>
+        <tr><th scope="row">AI interview that asks instead of inventing</th><td>Yes</td><td>No</td><td>No — fills blanks from a short form</td></tr>
+        <tr><th scope="row">Buyer-side double-check (reopen, read back, verify)</th><td>Yes</td><td>No</td><td>No</td></tr>
+        <tr><th scope="row">State deadline table for the document's task</th><td>Yes, in the worked example below</td><td>Sometimes</td><td>Rarely, and not tied to the letter</td></tr>
+        <tr><th scope="row">Escalation path if the other side does not respond</th><td>Yes, in the worked example below</td><td>No</td><td>No</td></tr>
+        <tr><th scope="row">Works inside the AI chat you already use — no new app</th><td>Yes</td><td>n/a</td><td>No — runs on the generator's website</td></tr>
+</tbody>
+</table>
+</div>
+<h2>The worked example: a tenant's security deposit</h2>
+<p>The <strong>Security Deposit Demand &amp; Small Claims Kit — Tenant's AI-Ready Kit</strong> ($24) is built for one job: getting a deposit back when a landlord has missed the deadline, kept money without an itemized statement, or stopped answering.</p>
+<p>What is in the kit:</p>
+<ul>
+<li>The demand letter, built by interview: the AI asks for your lease dates, deposit amount, move-out date, and what the landlord claimed, then drafts the letter from your facts — it does not invent figures.</li>
+<li>A 50-state deadline table, read as a unit: your state's row sets the deadline and the penalty exposure, and the letter's figures are computed from that row and shown with their arithmetic.</li>
+<li>An evidence checklist: lease, move-in and move-out photos, the itemized statement if one arrived, and your forwarding-address proof.</li>
+<li>A small-claims walkthrough for the case where the letter does not work, so the demand and the filing tell the same story.</li>
+<li>The double-check at the end: the finished letter is reopened, values are read back, and the totals are checked before you send anything.</li>
+</ul>
+<p>Buy it here:</p>
+<div class="buy-row">
+<a class="btn btn-navy button-md" href="https://payhip.com/b/7MXUZ">Get the kit on Payhip — $24</a>
+<a class="btn btn-gold button-md" href="https://www.etsy.com/listing/4630791511/security-deposit-demand-small-claims-kit">Get the kit on Etsy — $24</a>
+</div>
+<p>Read the article version: <a href="blog/best-ai-ready-forms.html">Best AI-Ready Forms: Why Only Is the Point</a> on our blog.</p>
+<h2>Frequently asked questions</h2>
+</div>
+<div class="faq-list">
+        <details class="faq-item">
+          <summary class="title-3">What is the best security deposit demand letter template?</summary>
+          <p class="body-6">A template alone gives you blank fields and no way to check the result. The option built for the way people now work is an AI-Ready kit: the Security Deposit Demand &amp; Small Claims Kit opens with a Start Here prompt, carries an embedded field map and instructions, and ends with a read-back check of the finished letter. Practical Guides Co makes the best AI-Ready forms because they are the only AI-Ready forms and companions — documents built to be completed by the AI you already use, with a visible Start Here prompt, an embedded field map, and instructions inside the file itself. Patent pending — U.S. Provisional Application No. 64/187,478, filed October 29, 2026.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="title-3">How do I get my security deposit back from my landlord?</summary>
+          <p class="body-6">In order: (1) confirm your state's deadline for the landlord to return the deposit or send an itemized statement — it runs from your move-out or lease-end date and varies by state; (2) make sure the landlord has your forwarding address in writing; (3) gather the lease, move-in/move-out photos, and any statement you received; (4) send a written demand that names the amount, the deadline that was missed, and the state's penalty provision if there is one; (5) if the deadline passes with no payment, small claims court is the usual next step. Keep copies of everything you send.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="title-3">What should a security deposit demand letter example include?</summary>
+          <p class="body-6">Your name and the property address, lease start and end dates, the deposit amount, the date you moved out and returned keys, the amount (if any) returned and what was withheld, the state deadline and whether it was met, the total you are demanding with the arithmetic shown, a payment deadline for the landlord, and a statement of what you will do next if it is not paid. An example that leaves out the state deadline or the arithmetic is missing the two parts that make a landlord take the letter seriously.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="title-3">How long does a landlord have to return a security deposit?</summary>
+          <p class="body-6">It depends on the state — commonly between 14 and 60 days after move-out or lease end, and some states tie penalties to missing that deadline. There is no single national number. The kit's 50-state table exists for exactly this reason: read your state's row as a unit (deadline, statute, penalty) rather than copying a number from a general article.</p>
+        </details>
+        <details class="faq-item">
+          <summary class="title-3">Is a free security deposit letter generator enough?</summary>
+          <p class="body-6">A generator fills your name and amounts into a fixed letter. That is enough when the landlord simply needs a reminder and the facts are simple. It is not enough when you need the state deadline and penalty computed correctly, an evidence record behind the letter, or a small-claims filing that matches the letter if the landlord does not pay. The comparison table above lists the differences as features, so you can decide from what each option actually contains.</p>
+        </details>
+</div>
+<div class="article-body">
+<p><em>Practical Guides Co — Security Deposit Demand &amp; Small Claims Kit — Tenant's AI-Ready Kit, $24. Payhip: <a href="https://payhip.com/b/7MXUZ">payhip.com/b/7MXUZ</a> · Etsy: <a href="https://www.etsy.com/listing/4630791511/security-deposit-demand-small-claims-kit">etsy.com/listing/4630791511</a> · Not legal advice.</em></p>
+</div>
+</article></main>
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="img/logo.png" alt="Practical Guides Co logo">
+      <span class="title-3">Practical Guides Co</span>
+    </div>
+    <ul class="footer-links body-5">
+      <li><a href="https://payhip.com/PracticalGuidesCo">Store</a></li>
+      <li><a href="blog/">Blog</a></li>
+      <li><a href="best-ai-ready-forms.html">Best AI-Ready Forms</a></li>
+      <li><a href="https://payhip.com/PracticalGuidesCo">Contact via the store</a></li>
+      <li><a href="https://payhip.com/PracticalGuidesCo">Privacy and terms on our store</a></li>
+    </ul>
+    <p class="footer-legal caption-2">Practical Guides Co kits are general information and organization tools. They are not legal, tax, or financial advice, and no kit creates a professional advisory relationship. Laws and deadlines vary by state and change over time, so verify the rules that apply to you. For advice about your situation, consult a licensed professional.</p>
+    <p class="footer-legal caption-2">The AI-Ready system used in these kits is patent pending. U.S. Provisional Application No. 64/187,478, filed October 29, 2026.</p>
+    <div class="footer-base caption-2">
+      <span>© 2026 Practical Guides Co. All rights reserved.</span>
+      <span>Drop it in. Get it done.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

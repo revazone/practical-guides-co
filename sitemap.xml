@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://practical-guides-co.netlify.app/</loc>
-    <lastmod>2026-11-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://practical-guides-co.netlify.app/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://practical-guides-co.netlify.app/blog/</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://practical-guides-co.netlify.app/blog/how-long-does-a-landlord-have-to-return-a-security-deposit</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://practical-guides-co.netlify.app/blog/questions-to-ask-your-parents-before-they-die</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://practical-guides-co.netlify.app/blog/how-to-respond-to-an-hoa-violation-letter</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://practical-guides-co.netlify.app/blog/what-to-do-when-a-homeowner-wont-pay-a-contractor</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://practical-guides-co.netlify.app/blog/what-counts-as-child-support-expenses</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://practical-guides-co.netlify.app/blog/what-to-do-when-someone-dies-printable-checklist</loc><lastmod>2026-12-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

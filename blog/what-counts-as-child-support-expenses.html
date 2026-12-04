@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What Counts as Child Support Expenses? · Practical Guides Co</title>
+<meta name="description" content="Base support covers the everyday costs. Extra expenses get split when they are documented. What counts, what does not, and the record that gets you paid back.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://practical-guides-co.netlify.app/blog/what-counts-as-child-support-expenses">
+<link rel="icon" type="image/png" href="../img/favicon.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Practical Guides Co">
+<meta property="og:title" content="What Counts as Child Support Expenses? · Practical Guides Co">
+<meta property="og:description" content="Base support covers the everyday costs. Extra expenses get split when they are documented. What counts, what does not, and the record that gets you paid back.">
+<meta property="og:image" content="https://practical-guides-co.netlify.app/img/blog-what-counts-as-child-support-expenses-header.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* ============ Design tokens ============ */
+:root{
+  --navy:#152539;
+  --gold:#B08A4C;
+  --cream:#FAF6EF;
+  --ink:#1B1B1B;
+  --gray:#4A5560;
+  --line:#E4DECF;
+  --white:#FFFFFF;
+  --ease:cubic-bezier(0.22, 1, 0.36, 1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Poppins",system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  padding-top:80px;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:inherit}
+::selection{background:var(--gold);color:var(--white)}
+
+/* ============ Named text styles (Poppins only, 400/500/600, no italics) ============ */
+.heading-1{font-size:60px;line-height:60px;font-weight:600}
+.heading-2{font-size:48px;line-height:48px;font-weight:600}
+.heading-3{font-size:36px;line-height:40px;font-weight:600}
+.heading-4{font-size:30px;line-height:36px;font-weight:600}
+.heading-5{font-size:24px;line-height:32px;font-weight:600}
+.heading-6{font-size:20px;line-height:28px;font-weight:600}
+.title-1{font-size:20px;line-height:28px;font-weight:500}
+.title-2{font-size:18px;line-height:28px;font-weight:500}
+.title-3{font-size:16px;line-height:24px;font-weight:500}
+.title-4{font-size:14px;line-height:20px;font-weight:500}
+.title-5{font-size:12px;line-height:16px;font-weight:500}
+.body-1{font-size:16px;line-height:24px;font-weight:600}
+.body-2{font-size:16px;line-height:24px;font-weight:500}
+.body-3{font-size:16px;line-height:24px;font-weight:400}
+.body-4{font-size:14px;line-height:20px;font-weight:600}
+.body-5{font-size:14px;line-height:20px;font-weight:500}
+.body-6{font-size:14px;line-height:20px;font-weight:400}
+.button-lg{font-size:18px;line-height:28px;font-weight:600}
+.button-md{font-size:16px;line-height:24px;font-weight:600}
+.button-sm{font-size:14px;line-height:20px;font-weight:600}
+.button-xsm{font-size:12px;line-height:16px;font-weight:600}
+.caption-1{font-size:14px;line-height:20px;font-weight:500}
+.caption-2{font-size:14px;line-height:20px;font-weight:400}
+.caption-3{font-size:12px;line-height:16px;font-weight:600}
+.caption-4{font-size:12px;line-height:16px;font-weight:500}
+.caption-5{font-size:12px;line-height:16px;font-weight:400}
+h1,h2,h3,h4,h5,h6{text-wrap:balance}
+p{text-wrap:pretty}
+
+/* ============ Layout ============ */
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+section{scroll-margin-top:96px}
+.band{padding-top:96px;padding-bottom:96px}
+.band-tight{padding-top:64px;padding-bottom:64px}
+
+/* ============ Skip link ============ */
+.skip{
+  position:absolute;left:16px;top:-96px;z-index:200;
+  background:var(--navy);color:var(--white);
+  padding:8px 12px;border-radius:8px;text-decoration:none;
+  transition:top 300ms var(--ease);
+}
+.skip:focus{top:16px}
+
+/* ============ Floating nav ============ */
+.nav{
+  position:fixed;top:16px;left:50%;transform:translateX(-50%);
+  z-index:100;width:max-content;max-width:calc(100% - 32px);
+  display:flex;align-items:center;gap:24px;
+  background:rgba(250,246,239,0.86);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  border:1px solid var(--line);border-radius:999px;
+  padding:8px 8px 8px 16px;
+  box-shadow:0 8px 32px rgba(21,37,57,0.10);
+}
+.nav-brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--navy)}
+.nav-brand img{width:32px;height:32px;border-radius:999px}
+.nav-links{display:flex;align-items:center;gap:24px;list-style:none}
+.nav-links a{
+  text-decoration:none;color:var(--gray);
+  padding-bottom:2px;border-bottom:2px solid transparent;
+  transition:color 300ms var(--ease),border-color 300ms var(--ease);
+}
+.nav-links a:hover{color:var(--navy)}
+.nav-links a.active{color:var(--navy);border-bottom-color:var(--gold)}
+
+/* ============ Buttons ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:8px 12px;border-radius:8px;border:1px solid transparent;
+  text-decoration:none;cursor:pointer;white-space:nowrap;
+  transition:background-color 300ms var(--ease),color 300ms var(--ease),opacity 300ms var(--ease),transform 300ms var(--ease);
+}
+.btn:active{transform:scale(0.98)}
+.btn-navy{background:var(--navy);color:var(--white)}
+.btn-navy:hover{background:#0E1B2A}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:#9C7740;color:var(--white)}
+.btn-block{width:100%}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ============ Hero ============ */
+.hero{padding-top:64px;padding-bottom:96px;text-align:center}
+.hero-inner{max-width:680px;margin:0 auto}
+.hero h1{
+  background:linear-gradient(180deg,#000000 0%,#666666 100%);
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.hero-sub{color:var(--gray);margin-top:24px}
+.hero-cta{margin-top:32px}
+.hero-proof{color:var(--gray);margin-top:16px}
+.hero-proof .dot{color:var(--gold);padding:0 4px}
+.video-frame{
+  max-width:800px;margin:48px auto 0;
+  border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  background:var(--navy);
+}
+.video-frame .ratio{position:relative;padding-top:56.25%}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* ============ Section heads ============ */
+.sec-head{max-width:680px;margin:0 auto 48px;text-align:center}
+.sec-head p{color:var(--gray);margin-top:16px}
+.sec-head.left{margin-left:0;text-align:left}
+
+/* ============ Benefits ============ */
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.benefit{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;
+  padding:32px 24px;
+}
+.benefit .icon svg{display:block}
+.benefit .icon{
+  width:48px;height:48px;border-radius:12px;
+  background:var(--cream);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--navy);font-size:24px;margin-bottom:24px;
+}
+.benefit h3{margin-bottom:8px}
+.benefit p{color:var(--gray)}
+
+/* ============ Steps ============ */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;
+  padding:32px 24px;
+}
+.step .num{
+  width:48px;height:48px;border-radius:999px;
+  background:var(--navy);color:var(--white);
+  display:flex;align-items:center;justify-content:center;margin-bottom:24px;
+}
+.step h3{margin-bottom:8px}
+.step p{color:var(--gray)}
+
+/* ============ Tagline reveal ============ */
+.tagline{text-align:center}
+.tagline .line{display:block}
+.tagline .w{
+  color:rgba(27,27,27,0.30);
+  transition:color 700ms var(--ease);
+  transition-delay:var(--d,0ms);
+}
+.tagline.on .w{color:var(--ink)}
+.tagline .accent.on,.tagline.on .w.accent{color:var(--gold)}
+
+/* ============ Kits ============ */
+.kits-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:16px;
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform 500ms var(--ease),box-shadow 500ms var(--ease);
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(21,37,57,0.10)}
+.card-media{position:relative}
+.card-media img{width:100%;aspect-ratio:7/6;object-fit:cover}
+.badge-free{
+  position:absolute;top:12px;left:12px;
+  background:var(--gold);color:var(--navy);
+  padding:4px 12px;border-radius:999px;
+}
+.card-body{padding:24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body p{color:var(--gray);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:16px}
+.price{color:var(--navy)}
+.free-block{margin-top:64px}
+.free-head{max-width:680px;margin:0 auto 48px;text-align:center}
+.free-head p{color:var(--gray);margin-top:16px}
+.free-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:736px;margin:0 auto}
+.band-alt{background:var(--white)}
+.card-media.top img{object-position:top center}
+.flow-frame{max-width:880px;margin:48px auto 0}
+.flow-frame img{width:100%;border:1px solid var(--line);border-radius:16px}
+
+/* ============ Proof strip ============ */
+.proof{background:var(--navy);color:var(--cream)}
+.proof-row{
+  display:flex;flex-wrap:wrap;justify-content:center;align-items:center;
+  gap:16px 32px;text-align:center;
+}
+.proof-row .sep{color:var(--gold)}
+
+/* ============ FAQ ============ */
+.faq-list{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;
+  padding:24px;
+}
+.faq-item summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  color:var(--navy);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .ph{
+  font-size:20px;color:var(--gold);flex:none;
+  transition:transform 300ms var(--ease);
+}
+.faq-item[open ] summary .ph{transform:rotate(45deg)}
+.faq-item p{color:var(--gray);margin-top:16px}
+
+/* ============ Final CTA ============ */
+.final{background:var(--navy);color:var(--cream);text-align:center}
+.final h2{color:var(--white)}
+.final p{color:var(--cream);opacity:0.82;max-width:680px;margin:16px auto 0}
+.final .btn{margin-top:32px}
+
+/* ============ Footer ============ */
+footer{background:var(--navy);color:var(--cream);border-top:1px solid rgba(250,246,239,0.16)}
+.footer-inner{padding-top:64px;padding-bottom:48px}
+.footer-brand{display:flex;align-items:center;gap:8px;color:var(--white)}
+.footer-brand img{width:32px;height:32px;border-radius:999px}
+.footer-links{display:flex;flex-wrap:wrap;gap:16px 32px;list-style:none;margin-top:32px}
+.footer-links a{
+  color:var(--cream);text-decoration:none;opacity:0.86;
+  transition:opacity 300ms var(--ease),color 300ms var(--ease);
+}
+.footer-links a:hover{opacity:1;color:var(--gold)}
+.footer-legal{color:var(--cream);opacity:0.66;margin-top:32px;max-width:800px}
+.footer-base{
+  display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;
+  margin-top:32px;padding-top:24px;border-top:1px solid rgba(250,246,239,0.16);
+  color:var(--cream);opacity:0.66;
+}
+
+/* ============ Scroll reveal ============ */
+.reveal{opacity:0;transform:translateY(32px);transition:opacity 700ms var(--ease),transform 700ms var(--ease)}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .benefits{grid-template-columns:repeat(2,1fr)}
+  .kits-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .heading-1{font-size:36px;line-height:40px}
+  .heading-2{font-size:30px;line-height:36px}
+  .heading-3{font-size:24px;line-height:32px}
+  .band{padding-top:64px;padding-bottom:64px}
+  .hero{padding-top:32px;padding-bottom:64px}
+  .nav{gap:16px;padding-left:12px}
+  .nav-links{display:none}
+  .nav-brand .title-3{font-size:14px;line-height:20px}
+  .benefits,.steps,.kits-grid,.free-grid{grid-template-columns:1fr}
+  .proof-row{gap:8px 16px}
+  .footer-base{flex-direction:column}
+}
+
+/* ============ Reduced motion ============ */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition:none !important;animation:none !important}
+  .reveal{opacity:1;transform:none}
+  .tagline .w{color:var(--ink)}
+  .tagline .w.accent{color:var(--gold)}
+  .card:hover{transform:none}
+}
+
+.article-wrap{max-width:780px;margin:0 auto;padding:120px 24px 72px}
+.article-wrap .kicker{color:var(--gold);font-weight:600;letter-spacing:.08em;text-transform:uppercase;font-size:13px;margin-bottom:12px}
+.article-wrap h1{color:var(--navy);font-size:34px;line-height:1.25;font-weight:600;margin-bottom:10px}
+.article-date{color:#5A6B7F;font-size:14px;margin-bottom:24px}
+.article-wrap figure{margin:28px 0}
+.article-wrap figure img,.article-hero{width:100%;height:auto;border-radius:12px;display:block}
+.article-body p{color:#2A3A4E;font-size:17px;line-height:1.75;margin-bottom:18px}
+.article-body h2{color:var(--navy);font-size:23px;font-weight:600;margin:34px 0 12px}
+.article-body ul,.article-body ol{color:#2A3A4E;font-size:17px;line-height:1.75;margin:0 0 18px 22px}
+.article-body li{margin-bottom:8px}
+.article-body a{color:var(--gold);font-weight:500}
+.video{position:relative;padding-bottom:56.25%;height:0;margin:28px 0}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;border-radius:12px}
+.more-blog{margin-top:44px;padding-top:24px;border-top:1px solid rgba(21,37,57,.14)}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:28px;margin-top:36px}
+.post-card{background:var(--white);border:1px solid rgba(21,37,57,.12);border-radius:14px;overflow:hidden}
+.post-card img{width:100%;height:210px;object-fit:cover;display:block}
+.post-card .pc-body{padding:20px 22px 24px}
+.post-card .pc-date{color:#5A6B7F;font-size:13px;margin-bottom:6px}
+.post-card h3{color:var(--navy);font-size:19px;line-height:1.4;font-weight:600;margin-bottom:8px}
+.post-card p{color:#2A3A4E;font-size:15px;line-height:1.65;margin-bottom:14px}
+.post-card a{color:var(--gold);font-weight:600;text-decoration:none}
+</style>
+</head><body>
+<a class="skip body-5" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="nav-brand" href="../index.html">
+    <img src="../img/logo.png" alt="Practical Guides Co logo">
+    <span class="title-3">Practical Guides Co</span>
+  </a>
+  <nav aria-label="Main">
+    <ul class="nav-links body-5">
+      <li><a href="../index.html#kits">Drop-In AI Kits</a></li>
+      <li><a href="../index.html#companions">Companions</a></li>
+      <li><a href="../index.html#how">How it works</a></li>
+      <li><a href="../index.html#faq">FAQ</a></li>
+      <li><a href="index.html" class="active">Blog</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-navy button-sm" href="../index.html#free">Get a free kit</a>
+</header>
+<main id="main"><article class="article-wrap">
+<p class="kicker">From the blog</p>
+<h1>What Counts as Child Support Expenses?</h1>
+<p class="article-date">November 24, 2026</p>
+<img class="article-hero" src="../img/blog-what-counts-as-child-support-expenses-header.jpg" alt="A child&#x27;s school backpack, a folder of receipts, a notebook and a pen on a kitchen table in warm morning light">
+<div class="article-body">
+<ul><li><strong>Header:</strong> `2026-11-24-what-counts-as-child-support-expenses-header.png` (1920×1280) — placement: Payhip's separate <strong>"Blog post image" field</strong> at publish time (that field — not a body image — drives the blog listing thumbnail and the image at the top of the post page; a body-only header leaves the listing showing a grey placeholder). Alt text: "A child's school backpack, a folder of receipts, a notebook and a pen on a kitchen table in warm morning light — what counts as child support expenses". Design: a calm kitchen-table scene with no people — a fresh design for this post, different from Post #1's overhead flat-lay, Post #2's window still life, Post #3's kitchen-table scene, and Post #4's workbench, and it does not copy or echo the Co-Parenting kit's cover art.</li><li><strong>In-body:</strong> `2026-11-24-what-counts-as-child-support-expenses-in-body.png` (1920×1280) — placement: in the body after the "The part that decides whether you get paid back" section. Alt text: "A close-up of a paper receipt next to a handwritten expense log with a pen — logging each child support expense with its receipt is what turns a disputed cost into a paid one". Design: a detail close-up, different again from the header and from previous posts.</li><li>Both images were generated fresh for this post in the store's warm, inspirational photo style. No real photo of Ray, no unlicensed photos.</li></ul>
+<p>You paid for the braces. Or the after-school program. Or the new winter coat. And now you're staring at the receipt wondering: does this count as a child support expense — or is this one on you?</p>
+<p>It's the question behind a thousand co-parenting arguments. Some expenses are already inside the monthly payment; others sit outside it and get split between both parents. Which bucket an expense falls into is the whole argument — and the whole answer.</p>
+<h2>Bucket one: what the monthly payment already covers</h2>
+<p>The monthly number isn't a list of items. Federal law requires every state to have numeric child support guidelines that turn both parents' incomes into one dollar figure, built to absorb the everyday costs of raising a child: the child's share of the rent or mortgage, utilities, groceries, clothing, and getting them to school and appointments. Most states use the income-shares model, which estimates what the household would have spent on the child and splits it in proportion to what each parent earns.</p>
+<p>So the winter coat, the school lunches, the electricity bill: those are already in the number. Nobody itemizes them, and nobody reimburses them one by one.</p>
+<h2>Bucket two: the extras that get split on top</h2>
+<p>Then there are the costs too big, too irregular, or too specific to fold into a monthly average. These are usually handled separately — added on top of base support and divided between the parents, most often in proportion to income:</p>
+<p><strong>Uninsured medical costs.</strong> Health insurance premiums are usually factored into the support calculation, but the out-of-pocket part — co-pays, deductibles, prescriptions, glasses, dental work, braces, therapy — is typically split.</p>
+<p><strong>Work-related childcare.</strong> Daycare, after-school programs, and summer care a parent needs in order to work (or attend school or training for work) are treated as a mandatory add-on in most states. The key word is work-related: childcare so a parent can work qualifies; a babysitter for a night out generally doesn't.</p>
+<p><strong>Education beyond the basics.</strong> Routine school supplies and fees are inside base support. Private school tuition, specialized tutoring, and special-needs education costs are usually treated as extras — but only when they're necessary for that child's particular needs, not simply a parent's preference for a more expensive option.</p>
+<p><strong>Substantial extracurriculars.</strong> A neighborhood soccer league is ordinary recreation. A competitive travel team, intensive music instruction, or a specialized arts program with real equipment, travel, and coaching costs can qualify — and it's the category courts scrutinize most.</p>
+<p>Many orders set a threshold for routine out-of-pocket costs — often around $250 per child per year — below which small medical costs are just absorbed. That number varies by order and state.</p>
+<h2>What usually doesn't count</h2>
+<p>A child's phone, tablet, or computer is generally treated as part of basic support — or as a gift — not an extraordinary expense. One parent's personal spending doesn't count. And college is its own question: whether a court can order a parent to help pay for college depends entirely on state law. There's no federal rule, and in many states the answer is no.</p>
+<p>Two things worth knowing: child support payments are not taxable income to the parent who receives them, and they're not tax-deductible to the parent who pays. And the final authority is always your own order — if your order defines extraordinary expenses, that definition wins over any general list, including this one. Pull it out and read that section; then check your state's guidelines, which every state's child support agency publishes online.</p>
+<h2>The part that decides whether you get paid back</h2>
+<p>Here's the half the law-firm articles skip: even when an expense clearly counts, you only get reimbursed if you can prove it. A judge, a mediator, or even a reasonable ex needs four things, and they're all easy if you capture them the day you pay:</p>
+<ol><li><strong>The date.</strong> When did you pay it?</li><li><strong>The amount.</strong> What did it cost, exactly?</li><li><strong>The receipt.</strong> Keep it — a photo the same day beats a crumpled paper found in a drawer three months later.</li><li><strong>The notice.</strong> Tell the other parent in writing, before you spend if your order requires it, and at the same time you pay if it doesn't. A short message with the amount and your split beats a surprise bill in December.</li></ol>
+<p>Most extraordinary-expense fights aren't about whether braces count. Both parents usually agree they do. The fight is about a total nobody can verify, a receipt nobody can find, and a bill that arrived months after the money was spent. A dated log with the receipt attached ends that fight before it starts.</p>
+<p>Everyday costs are inside the monthly payment, big or unusual costs get split on top, and the split only works if someone kept the record.</p>
+<p>If you want the record-keeping part ready to use, our <strong>Co-Parenting Expense Tracker &amp; Communication Log</strong> is the expense log and the communication log in one printable kit — a place for every receipt, every split, and every message about money, so nothing is argued from memory: <a href="https://payhip.com/b/2Y89h">payhip.com/b/2Y89h</a>. It's AI-Ready, so you can drop it into the AI assistant you already use and it will help you log an expense and draft the message to the other parent — no new app.</p>
+<p><em>Practical Guides Co kits are general information and organization tools — not legal advice. Child support rules, guideline calculations, and what counts as an extraordinary expense vary by state and by your court order; check your state's current guidelines and your order, or ask a licensed family-law attorney if you're unsure.</em></p>
+<figure><img src="../img/blog-what-counts-as-child-support-expenses-inbody.jpg" alt="A close-up of a paper receipt next to a handwritten expense log with a pen"></figure>
+</div>
+<p class="more-blog"><a href="index.html">More from the blog</a></p>
+</article></main>
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <img src="../img/logo.png" alt="Practical Guides Co logo">
+      <span class="title-3">Practical Guides Co</span>
+    </div>
+    <ul class="footer-links body-5">
+      <li><a href="https://payhip.com/PracticalGuidesCo">Store</a></li>
+      <li><a href="index.html">Blog</a></li>
+      <li><a href="https://payhip.com/PracticalGuidesCo">Contact via the store</a></li>
+      <li><a href="https://payhip.com/PracticalGuidesCo">Privacy and terms on our store</a></li>
+    </ul>
+    <p class="footer-legal caption-2">Practical Guides Co kits are general information and organization tools. They are not legal, tax, or financial advice, and no kit creates a professional advisory relationship. Laws and deadlines vary by state and change over time, so verify the rules that apply to you. For advice about your situation, consult a licensed professional.</p>
+    <p class="footer-legal caption-2">The AI-Ready system used in these kits is patent pending. U.S. Provisional Application No. 64/187,478, filed October 29, 2026.</p>
+    <div class="footer-base caption-2">
+      <span>© 2026 Practical Guides Co. All rights reserved.</span>
+      <span>Drop it in. Get it done.</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
